@@ -42,7 +42,7 @@ function App() {
   const [news, setNews] = useState([]);
 
   useEffect(() => {
-    fetch("https://newsapi.org/v2/top-headlines?country=in&apiKey=YOUR_API_KEY")
+    fetch("https://api.cricapi.com/v1/currentMatches?apikey=YOUR_API_KEY")
       .then(res => res.json())
       .then(data => setNews(data.articles));
   }, []);
